@@ -45,7 +45,8 @@ Run every gate over the plan; each unmet obligation is a finding.
 - **Verifiability gate** — every planned change maps to a verification method the matrix declares, or the plan schedules
   the work to build the missing method and record its matrix row before anything depends on that change being correct. A
   planned change with neither a declared verification method nor a scheduled build of one is a finding, and so is a
-  mapping to a declared method that does not actually exercise the changed surface.
+  mapping to a declared method that does not actually exercise the changed surface — exercising it means a test,
+  existing or planned, that observes the changed behavior.
 - **Architecture gate** — the structure the plan commits to conforms to the architecture guidance — layers, boundaries,
   abstractions, and declared design principles — with the guidance a proposed decision violates cited. A structural
   decision the plan must make that no guidance governs is a gap finding.

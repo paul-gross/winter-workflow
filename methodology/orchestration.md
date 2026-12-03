@@ -56,7 +56,8 @@ independent parallel work.
 Close through **verification**: spawn the canonical `verification-engineer` role to verify through a method the
 application's verifiability matrix declares, building and recording a missing method rather than improvising an LLM
 pass. Spawn `frontend-verifier` / `backend-verifier` for runtime checks. A green build or type-check is not
-verification.
+verification. Where the node forbids changes, the verifier holds the verification-only seat
+[completion](./completion.md#tested) defines: it reports the missing test or method rather than building it.
 
 ### `review`
 

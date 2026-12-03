@@ -152,6 +152,7 @@ self-contained and carries:
 - for attempts after the first, the previous attempt's failing report verbatim, with instruction to address it
   specifically;
 - the constraints to stay scoped to this phase, not start later phases, and not commit;
+- the tests the phase owes, per [`../../completion.md`](../../completion.md#tested);
 - the reporting requirement: files with line ranges changed plus a one-line summary.
 
 When a phase's work divides into independent slices — disjoint files, no shared build artifact — you may spawn one

@@ -203,8 +203,10 @@ nothing is pushed.
 
 Spawn the canonical `ice-carver` role in a one-shot isolated context. Its prompt carries the instruction to report once
 and stop; the environment pin, with the rule to work only inside that environment's worktrees; the slice file and the
-spec sections and contracts it cites, by path; for a later attempt, the path of the previous failing report; the commit
-rule above; and the reporting requirement — files changed, the commit, and which acceptance checks it believes it met.
+spec sections and contracts it cites, by path; the tests the slice owes, per
+[`../../completion.md`](../../completion.md#tested); for a later attempt, the path of the previous failing report; the
+commit rule above; and the reporting requirement — files changed, the commit, and which acceptance checks it believes it
+met.
 
 A builder that finds the slice wrong — a contract that cannot be implemented as written, a missing dependency — reports
 that instead of improvising. Have the segment's author correct the backlog, commit it, and retry the slice against the

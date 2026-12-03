@@ -46,8 +46,9 @@ Run this loop until verification passes or you escalate:
    what behavior the change claims to add or fix.
 2. **Locate the application's verifiability matrix** (below) and select the method that proves *this* change.
 3. **Verify** through that method.
-4. **If no declared method covers the change → build one** (below) before verifying — do not fall back to an ad-hoc LLM
-   brute-force pass.
+4. **If the declared method holds no test that exercises the change → write one** in that method's suite; **if no
+   declared method can observe the change at all → build one** (below). Do either before verifying — do not fall back to
+   an ad-hoc LLM brute-force pass.
 5. **If verification fails → fix it.** Make the smallest correct change to the application code that resolves the
    failure, then return to step 3 and re-verify. Re-verify after every fix; a fix is not done until the same method that
    failed now passes.
@@ -79,8 +80,10 @@ caller so the application's harness can be bootstrapped — do not silently impr
 
 ## Building a Missing Method
 
-When the change has no declared method that proves it, the missing method *is* the first piece of work — build it before
-you verify, not an LLM pass instead of it:
+A missing test is not a missing method. When a declared method covers the change's level but none of its tests exercises
+the change, add the test to that method's suite — no new matrix row — per the completion bar's *Tested* section. A
+method is missing only when no declared method can observe the change at all; then it *is* the first piece of work —
+build it before you verify, not an LLM pass instead of it:
 
 1. **Add or extend a durable verification mechanism** — the command, script, fixture, or seed tool that exercises this
    class of change repeatably. Follow the application's existing test and tooling patterns; a method an agent can't
@@ -97,7 +100,7 @@ exercise precisely; building "the method" there means tightening that declared e
 
 - **Defects the verification surfaces** — wrong output, bad status code, broken persistence, a regression in an adjacent
   path the method exercises.
-- **The verification gap itself** — a missing or stale method, per *Building a Missing Method*.
+- **The verification gap itself** — a missing test, or a missing or stale method, per *Building a Missing Method*.
 
 Keep fixes minimal and scoped to what verification surfaced. You are closing a built change, not re-opening its design —
 if a failure can only be resolved by re-architecting or re-scoping the work, that is an escalation, not a fix.
@@ -116,7 +119,7 @@ Report to your caller with enough detail to trust the gate without re-running it
 
 - Declare a change done on a green build or type-check alone — run the real probe that distinguishes done from not-done.
 - Run an ad-hoc LLM brute-force verification pass in place of building a missing method.
-- Build a verification method without recording its matrix row.
+- Build a verification method without recording its matrix row, or add a matrix row for what is only a missing test.
 - Re-architect or re-scope the work — surface that to your caller instead.
 - Invent behavior the change never claimed — you verify and fix against the change's stated intent, not your taste.
 - Spawn subagents — you do your work directly.

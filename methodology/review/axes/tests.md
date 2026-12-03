@@ -26,8 +26,8 @@ testing harnesses the tests are expected to use.
 - **Implementation-pinned tests** — tests coupled to implementation detail rather than behavior, which break on a safe
   refactor and stay green on a regression.
 - **Wrong level** — checks living at the wrong level for the declared requirements or the pyramid default: an end-to-end
-  test asserting what a unit test owns, or a unit test stubbing so much of the world it silently became an integration
-  test.
+  test asserting what a unit test owns, a unit test stubbing so much of the world it silently became an integration
+  test, or the same behavior pinned again at a second level.
 - **Test debt the change creates** — useless or dead tests left behind, and application refactors that would materially
   simplify the tests.
 

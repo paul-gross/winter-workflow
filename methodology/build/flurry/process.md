@@ -115,8 +115,9 @@ Each task ice-carver's invocation carries, in order:
 2. **The environment pin** — the environment name and the absolute worktree path(s) for the repo(s) the task touches
    (`<workspace>/<env>/<repo>`), with the hard rule to work only inside that environment's worktrees, never change
    directory out, and never fall back to a source checkout under `projects/`.
-3. **The task** — what to build and why; a non-leading task in a track is told that earlier tasks in the track have
-   already committed on this branch and its work builds on them.
+3. **The task** — what to build and why, with the tests it owes per [`../../completion.md`](../../completion.md#tested);
+   a non-leading task in a track is told that earlier tasks in the track have already committed on this branch and its
+   work builds on them.
 4. **The runtime-verification requirement** — the definition-of-done bar: a green build or typecheck is not verification
    — run a real probe (execute the affected test, curl the endpoint, invoke the CLI, load the page) and report what was
    run and observed. The prompt passes the base URL and port from `workspace:/context/project/project-setup.md` or the

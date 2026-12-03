@@ -45,7 +45,9 @@ ambiguity. Include:
 4. **Dependency map** — what depends on what (which abstractions, which concrete implementations)
 5. **Registration requirements** — DI registrations, entity registrations, route registrations
 6. **Data flow** — how data moves through the system for this feature
-7. **Open questions** — anything needing clarification before implementation
+7. **Verification bindings** — each change's verification method and the behavior its tests must pin, per
+   `winter-workflow:/methodology/planning/plan-shape.md` §What a plan owns
+8. **Open questions** — anything needing clarification before implementation
 
 ## Design Principles
 

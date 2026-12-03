@@ -42,7 +42,8 @@ The full set, enabled per altitude:
 - **Decisions with their governing rule** — each architectural choice the builder must not get wrong, citing the
   architecture-guidance rule it answers to.
 - **Verification bindings** — each planned change mapped to a declared verifiability-matrix method id, or the scheduled
-  work to build the missing method first. Enabled at every altitude, down to the one-liner.
+  work to build the missing method first, together with the behavior the change's tests at that method's level must pin
+  — stated as the claim, not as cases. Enabled at every altitude, down to the one-liner.
 - **Acceptance criteria** — how done is judged, stated against the verification bindings. Enabled at every altitude:
   phases carry them when phases exist; the plan states them directly at lower altitudes.
 - **Phases** — ordered, independently verifiable increments, each with acceptance criteria, covering every surface the
@@ -63,7 +64,7 @@ At any altitude:
 - **Defensive prose** — text addressed to a hypothetical reviewer rather than the builder: justifications, reassurances,
   and anticipated-objection clauses accreted across review rounds.
 - **Test enumerations** — lists of individual test cases beyond the phase acceptance criteria; case selection belongs to
-  the builder and the verification engineer.
+  the builder and the verification engineer. A binding's pinned claim is not an enumeration.
 
 ## The removability rule
 

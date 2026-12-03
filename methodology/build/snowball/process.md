@@ -77,6 +77,7 @@ intent (Sonnet/Terra class) and awaits its result, supplying:
   excerpts) with the instruction to address those specifically;
 - the constraints to keep the change minimal, not refactor, not add error handling for impossible scenarios, and not
   commit;
+- the tests the change owes, per [`../../completion.md`](../../completion.md#tested);
 - the reporting requirement: files with line ranges changed plus a one-sentence summary.
 
 **Verify.** Each iteration then spawns the selected verifier role in a one-shot isolated context and awaits its result,
