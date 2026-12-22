@@ -3,10 +3,8 @@
 Winter-workflow produces generated artifacts that are not deliverables of the target repository. This file owns only the
 extension's artifact kinds, file naming, and producer/consumer policy.
 
-The Winter CLI owns the artifact-directory command, output contract, resolution rules, and defaults at
-`workspace:/context/winter/cli/usage/space.md`. Its configuration owner is
-`workspace:/context/winter/cli/configuration/space.md`. Consumers follow those live documents rather than copying their
-syntax or configuration facts here.
+The Winter CLI owns the artifact-directory command, its output, and its configuration, described at
+`winter:/workspace/inspect/path`. Consumers follow that topic rather than copying its facts here.
 
 ## Artifact kinds and naming
 
@@ -21,9 +19,8 @@ When a same-day run must coexist with an existing artifact, insert `<HHMM>` afte
 
 ## Consumer policy
 
-- Resolve the kind's directory with the Winter CLI command that `workspace:/context/winter/cli/usage/space.md`
-  documents, and stop if it fails or returns an empty value. Never substitute a relative, root, target-worktree, or
-  other fallback path.
+- Resolve the kind's directory with the Winter CLI command that `winter:/workspace/inspect/path` documents, and stop if
+  it fails or returns an empty value. Never substitute a relative, root, target-worktree, or other fallback path.
 - Ensure the resolved destination exists before writing. Artifact producers do not modify repository ignore rules or
   treat generated artifacts as target deliverables. The extension instead declares its kinds in `winter-ext.toml`
   `[excludes] space_kinds`, so `winter ws init` excludes them from the workspace repository; a kind added to the table
