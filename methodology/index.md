@@ -5,6 +5,7 @@
 | [Philosophy](./philosophy.md)                     | You need the hybrid harness/software-engineer identity and doc-first principles behind this extension.                                                                  |
 | [Completion](./completion.md)                     | You need the shared tested-and-docs-updated definition of done.                                                                                                         |
 | [Orchestration](./orchestration.md)               | You are a worker inside an external agent-orchestration system (a blizzard fleet node-step) and need the methodology your node maps to.                                 |
+| [Lich](./lich/process.md)                         | You are the user's standing chief of staff: the one session that delegates and tracks everything they ask for.                                                          |
 | [Planning](./planning/process.md)                 | You need to author or revise an implementation plan — or the plan-shape conventions that govern one.                                                                    |
 | [Build](./build/index.md)                         | You need to choose the build process that fits the work.                                                                                                                |
 | [Review](./review/index.md)                       | You need the review process, scopes, or evidence seams.                                                                                                                 |

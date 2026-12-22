@@ -7,6 +7,15 @@ workspace.
 
 ## ✨ Features
 
+### Command
+
+- **Summon the lich** (`summon-lich`) — make one session the agent you always talk to, a chief of staff for everything
+  around your development work. Bring it builds, questions, research, issues, reviews, or stray ideas; it hands each to
+  background agents, picks the right build process when one is needed, brings you only the decisions and results that
+  matter, and stays free to talk. One lich serves the whole machine: a ledger in `~/.local/state/winter/lich/` carries
+  open work and your standing instructions across sessions and workspaces. See the
+  [process](methodology/lich/process.md).
+
 ### Build
 
 - **Rapid iteration** (`rapid-iteration`) — keep an interactive local build moving with a responsive coordinator,

@@ -15,6 +15,8 @@ Pick the process by the shape of the work and the caller's selected mode before 
 
 - **Rapid iteration vs. iceberg** is the completion contract: choose rapid iteration only for an explicitly selected
   deferred-hardening mode. Iceberg delegates an open-ended stream under the ordinary development contract.
+- **Iceberg vs. [lich](../lich/process.md)** is scope: iceberg is one development operation that ends when its targets
+  are done. The lich is not a build process. It is a standing role that manages all of the user's work.
 - **Snowball vs. glacier** is weight: snowball is one packed throw at one spot, and work that turns out to need design,
   phasing, or additional roles bails from snowball to glacier.
 - **Flurry vs. glacier** is track shape: glacier drives one feature down one linear track; flurry runs many small
