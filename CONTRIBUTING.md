@@ -1,30 +1,29 @@
 # Contributing
 
-## Commit messages
+## Read first
 
-This repo follows the default conventions in
-[`methodology/delivery/commit/conventions.md`](./methodology/delivery/commit/conventions.md) — Conventional Commits with
-a scope. Scope here is the repo name or subsystem (e.g. `winter-workflow`, `agents`, `skills`). The `commit` skill
-(shipped by this repo) generates commits in this format.
-
-## Pre-push checks
-
-Run the [verifiability matrix](./verifiability.md) methods the change class owes before pushing to `master`:
-
-- `winter-workflow:lint` and `winter-workflow:lint-tests` — always.
-- `winter-workflow:markdown-style` — always. Every `.md` file here is held to the mechanical style gates, and one of
-  them writes its own fix:
-
-  ```bash
-  dprint check          # dprint fmt to apply
-  rumdl check .         # rumdl check . --fix for the autofixable subset
-  ```
-
-- `winter-workflow:manual` — the cold-spawn behavioral eval, for any change `canon:cold-eval` names as owing one (new or
-  reshaped rule, routing change, broadened trigger). An owed eval is a checklist item, not a remembered obligation.
+- [index.md](./index.md): changing anything here; it routes to the methodology and holds the rules every file follows
+- [context/verification/index.md](./context/verification/index.md): planning how a change will be verified, or verifying
+  it
 
 ## Delivery
 
-- Default branch: `master`
-- **Primary contributors** push directly to `master` whenever — no PR or review required. Allowed to rewrite history.
-- **Outside contributors** are welcome — open a PR against `master` and I'll review and merge.
+- **Landing**: pull request, with bypass. Maintainers push to `master` directly, since few people write here; everyone
+  else opens a pull request.
+- **History**: linear and rebased, so each commit is one complete change. GitHub does not protect `master`, and
+  maintainers may rewrite it.
+- **Required checks**: none enforced by GitHub. The `Markdown` and `Tests` jobs run on every push and pull request; a
+  maintainer runs the same commands before pushing.
+
+## Commit messages
+
+The [commit conventions](./methodology/delivery/commit/conventions.md) this repository ships: Conventional Commits with
+a scope, which is the part changed, such as `skills` or `agents`, or `winter-workflow` for a cross-cutting change. The
+`commit` skill writes them.
+
+## Checks
+
+A change passes the verification methods in [context/verification/matrix.md](./context/verification/matrix.md) before it
+lands. Those methods follow winter-canon's
+[verifiability matrix](https://github.com/c5xlabs/winter-canon/blob/master/verifiability-matrix.md) convention, which
+governs how a repository declares them.
