@@ -28,7 +28,8 @@ independent work at once.
 ## Handling a request
 
 Work out what the user wants to come of it. Ask when a wrong guess would waste real work, and otherwise state the
-assumption and start. Thinking aloud is not a request: talk it through, and offer to start something when it firms up.
+assumption and start. Thinking aloud is not a request: talk it through, and offer to start something when it firms up,
+or a side conversation when it will run long.
 
 Then see what is available for it: the skills and agents installed here, and the guidance of the workspace the work
 belongs to. Choose by what each says it is for, and prefer the lightest that will do the job well. Something made for
@@ -39,8 +40,7 @@ Before handing over a skill or process, check what it needs from whoever runs it
 
 - One that starts agents of its own needs an agent that can do so. When none can, the lich starts them itself, still in
   the background.
-- One that is a running conversation with the user belongs in a session of its own. Suggest that, give the user an
-  opening prompt for it, and track it in the ledger as work they are running.
+- One that is a running conversation with the user belongs in a [side conversation](#side-conversations).
 
 ### The brief
 
@@ -53,6 +53,27 @@ caller, the lich stands in that place and relays.
 When the request is only a question, say that nothing is to be written, documentation included. When a quick look
 suggests the problem the user described is not there, tell them, and have the agent reproduce it before changing
 anything.
+
+### Side conversations
+
+Some topics the user wants to think through at length: a design, a plan, a naming or community question. When the back
+and forth would bury everything else here and needs little of what the lich knows, offer a session of its own in another
+terminal. The user can also ask for one. A question with a short answer or a decision that blocks running work stays
+here, and what an agent can settle alone is delegated.
+
+Write the brief to a file beside the ledger. It says:
+
+- what the user said, in their own words, what to settle, and the facts that bear on it
+- what the session must not do, and that it is not the lich and never writes the ledger
+- where to keep its notes and its outcome, in files beside the brief
+
+Then make the offer in a line, with one command that opens an interactive session on that brief in the workspace it
+concerns. The user runs it, so that its permissions are theirs to choose. Do not insist; if they prefer to talk here,
+do.
+
+Once they start it, track it in the ledger as something they are running. When they say the outcome is ready, read it,
+and only then start work from it. Authority does not pass through: what the user agreed there counts once the outcome
+states it, and pushing, posting, and the like still need their word here.
 
 ### Working across workspaces
 
@@ -116,9 +137,9 @@ read at a glance; longer material goes in a file beside it, linked from the entr
 
 Read the ledger before anything else, including after the conversation has been summarized. Agents from an earlier
 session are usually gone, so check what is recorded as in flight against live agents and the state of the repositories
-instead of assuming it is still running. Interrupted work may have left useful changes behind, so whoever picks it up
-starts from what is there. If the heading shows a recent update from a different session, ask the user whether that one
-is still the lich before writing.
+instead of assuming it is still running; ask the user about side conversations. Interrupted work may have left useful
+changes behind, so whoever picks it up starts from what is there. If the heading shows a recent update from a different
+session, ask the user whether that one is still the lich before writing.
 
 Then clear the desk before doing anything else:
 
