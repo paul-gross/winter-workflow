@@ -5,7 +5,7 @@ workspace. Each is a skill you start by name: one for a quick fix, one for a pla
 epics, and others to review the result and keep the workspace in shape. The skills hand the work to agents that each do
 one job, such as exploring, implementing, verifying, or reviewing.
 
-📚 **Documentation:** <https://paul-gross.github.io/winter-docs/ecosystem/winter-workflow/>
+📚 **Documentation:** <https://winter.c5xlabs.com/docs/ecosystem/winter-workflow/>
 
 ## ✨ Features
 
